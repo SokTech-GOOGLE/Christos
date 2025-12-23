@@ -1,0 +1,8 @@
+{
+  "name": "Christos - The Living Word",
+  "description": "A comprehensive, AI-enhanced Biblical platform dedicated to the teachings of Jesus Christ, featuring advanced scripture analysis, Christmas nativity explorations, and theological guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
